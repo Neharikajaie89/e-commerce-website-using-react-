@@ -68,7 +68,8 @@ http://localhost:3000
 
 ## 📸 Screenshots
 
-Add screenshots of your homepage, product page, and cart here.
+<img width="1898" height="871" alt="image" src="https://github.com/user-attachments/assets/8cc5127e-c170-480d-8eec-7eb969d5e79b" />
+
 
 ## 🔮 Future Enhancements
 
